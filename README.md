@@ -6,10 +6,10 @@
 
 # 网站图鉴 · Website Atlas
 
-一面「一个界面只说一件事」的网站图鉴：12 个真实网站首页截图，点一下就能预览。
+一面「一个界面只说一件事」的网站图鉴：14 个真实网站首页截图，点一下就能预览。
 
 - 在线网站：<https://linjunwu985-alt.github.io/website-gallery/>
-- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（5）
+- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（7）
 
 <p align="center">
   <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=game">
@@ -36,7 +36,7 @@
 | Motion Pack 12 · 微动效素材包 | <https://linjunwu985-alt.github.io/lottie-rive-motion-pack/> |
 | Apple Slides 演示图库 | <https://linjunwu985-alt.github.io/appleslides-replica/> |
 
-### 游戏相关设计（5）
+### 游戏相关设计（7）
 
 | 网站 | 地址 |
 | --- | --- |
@@ -45,6 +45,8 @@
 | 休闲博彩拆解 | <https://linjunwu985-alt.github.io/social-casino-teardown/> |
 | 机制周期表 | <https://linjunwu985-alt.github.io/indie-mechanic-table/> |
 | LUDOS · 玩法机制视觉图谱 | <https://linjunwu985-alt.github.io/ludos/lexicon/> |
+| 海外订阅图鉴 | <https://linjunwu985-alt.github.io/overseas-subscription-atlas/> |
+| AI ATLAS · 视觉志 | <https://linjunwu985-alt.github.io/ai-atlas/> |
 
 ## 设计原则：一个界面只说一件事
 
@@ -60,7 +62,7 @@
 
 ```text
 index.html      页面、样式与交互（单文件，无外部依赖）
-shots/          12 个站点的真实首页截图
+shots/          14 个站点的真实首页截图
 entry/          个人主页入口横幅与按钮（由个人主页 README 引用）
 preview.jpg     README 合集页预览图
 online.svg      README 顶部在线访问按钮

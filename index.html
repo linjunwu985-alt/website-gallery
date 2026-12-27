@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>网站图鉴 · Website Atlas</title>
-<meta name="description" content="12 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta name="description" content="14 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="网站图鉴 · Website Atlas">
-<meta property="og:description" content="12 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta property="og:description" content="14 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="shots/china-ev-sites-study.jpg">
 <style>
@@ -266,7 +266,7 @@ h1,h2,h3,p{margin:0}
     <div class="search-bar">
       <div class="search-field" id="searchField">
         <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
-        <input id="q" type="search" placeholder="搜索 12 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
+        <input id="q" type="search" placeholder="搜索 14 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
         <button class="search-clear" id="qClear" type="button" aria-label="清空搜索" hidden><svg class="ico"><use href="#i-x"/></svg></button>
       </div>
       <button class="search-cancel" id="searchCancel" type="button">取消</button>
@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">12 个网站 · 3 个合集</span>
+    <span id="footCount">14 个网站 · 3 个合集</span>
   </div>
 </footer>
 
@@ -306,7 +306,7 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：12 个网站 · 3 个合集
+   数据：14 个网站 · 3 个合集
    ============================================================ */
 const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
@@ -322,7 +322,9 @@ const SITES = [
   {slug:'game-interaction-atlas', title:'游戏交互技能图鉴', en:'Game Interaction Atlas', cat:'game', desc:'七门游戏设计手艺，一页一个重点：14 张原创矢量图解、21 份精选参考与可带走的验收清单。'},
   {slug:'social-casino-teardown', title:'休闲博彩拆解', en:'Social Casino Teardown', cat:'game', desc:'10 款游戏 × 9 个模型 × 42 个维度的痛点与策略拆解，430 个判断标注证据等级。'},
   {slug:'indie-mechanic-table', title:'机制周期表', en:'Indie Mechanic Table', cat:'game', desc:'36 个独立游戏通用机制、20 条配对规则与设计简报导出。'},
-  {slug:'ludos', title:'LUDOS · 玩法机制视觉图谱', en:'LUDOS', cat:'game', path:'ludos/lexicon/', desc:'64 个核心玩法机制、64 张来自真实游戏的高清主视觉，一屏只讲一个机制，按六个层级浏览与搜索。'}
+  {slug:'ludos', title:'LUDOS · 玩法机制视觉图谱', en:'LUDOS', cat:'game', path:'ludos/lexicon/', desc:'64 个核心玩法机制、64 张来自真实游戏的高清主视觉，一屏只讲一个机制，按六个层级浏览与搜索。'},
+  {slug:'overseas-subscription-atlas', title:'海外订阅图鉴', en:'Overseas Subscription Atlas', cat:'game', desc:'网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单的可视化图鉴。'},
+  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'game', desc:'310 件 AI 精品、9 座展馆的可视化视觉博物馆：每页一个重点，每件展品一页独立展签。'}
 ];
 
 const CATS = [

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="56" viewBox="0 0 228 56" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F1F24"/>
+      <stop offset="1" stop-color="#141417"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="228" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="#FFFFFF" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#2997FF" stop-opacity=".5"/>
+    </linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="226.5" height="54.5" rx="27.25" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="23" y="19" width="8.2" height="8.2" rx="2.4" fill="#2997FF"/>
+  <rect x="33.2" y="19" width="8.2" height="8.2" rx="2.4" fill="#BF5AF2"/>
+  <rect x="23" y="29.2" width="8.2" height="8.2" rx="2.4" fill="#FF9F0A"/>
+  <rect x="33.2" y="29.2" width="8.2" height="8.2" rx="2.4" fill="#30D158"/>
+  <text x="54" y="34.5" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="16" font-weight="650" letter-spacing=".01em" fill="#F5F5F7">打开网站图鉴</text>
+  <path d="M193 29.5 202 20.5M195.5 20.5H202V27" stroke="#F5F5F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

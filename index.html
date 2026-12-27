@@ -312,7 +312,7 @@ const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'design', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
   {slug:'design-spec-atlas', title:'网站设计规范图谱', en:'Design Spec Atlas', cat:'design', desc:'614 份网站设计规范与真实首页图库，计算样式自动提取、背景质感采样与横向对比。'},
   {slug:'spec-picks', title:'规范精选 · Spec Picks', en:'Spec Picks', cat:'design', desc:'从 614 份网站设计规范里挑出的可视化画册：六个基本功、二十屏精选与全量索引。'},
-  {slug:'folio-atlas', title:'全球 3D 作品集图鉴', en:'Folio Atlas', cat:'design', desc:'500 个 3D 作品集站点图鉴：技术栈识别、49 个可读源码项目与 36 条学习资源。'},
+  {slug:'folio-atlas', title:'Folio Atlas · 3D 作品集技法图鉴', en:'Folio Atlas', cat:'design', desc:'从 500 个 3D 作品集里精选 48 个画面，拆开 three.js、Shader、GSAP、R3F、Lenis、glTF、后期与 WebGPU 8 种技法；每种一页原创图解、交互实验室与真实案例。'},
   {slug:'form-design-index', title:'形序 · 全球设计系统索引', en:'Form Design Index', cat:'design', desc:'569 条设计资料，覆盖中国、海外与精选设计系统，可检索 18,802 个 GitHub 项目。'},
   {slug:'age-friendly-atlas', title:'适老化产品手册', en:'Age-Friendly Atlas', cat:'design', desc:'先调到 72 岁，再看你做的页面：模拟器、对比度工具、标准对照与十个常见坑。'},
   {slug:'hmi-visual-atlas', title:'座舱图鉴 · HMI Visual Atlas', en:'HMI Visual Atlas', cat:'design', desc:'一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。'},
@@ -380,6 +380,11 @@ function siteHref(s){
   if (IS_LOCAL) return LOCAL_PATHS[s.slug] || ('/' + s.slug + '/');
   return 'https://linjunwu985-alt.github.io/' + s.slug + '/';
 }
+/* 更新过的首页截图带版本号，避免旧图被缓存 */
+const SHOT_V = { 'folio-atlas': '20261227b' };
+function shotHref(s){
+  return `shots/${s.slug}.jpg${SHOT_V[s.slug] ? '?v=' + SHOT_V[s.slug] : ''}`;
+}
 
 /* ============================================================
    工具
@@ -416,7 +421,7 @@ function cardHTML(s, index){
   const href = siteHref(s);
   return `<article class="card">
     <div class="card-media">
-      <img src="shots/${s.slug}.jpg" width="960" height="600" alt="${esc(s.title)} 首页截图" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async"
+      <img src="${shotHref(s)}" width="960" height="600" alt="${esc(s.title)} 首页截图" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async"
         onload="this.classList.add('loaded')"
         onerror="this.closest('.card-media').classList.add('img-error');this.classList.add('loaded');this.style.display='none'">
       <button class="media-hit" type="button" data-preview="${s.slug}" aria-label="实时预览：${esc(s.title)}"></button>
@@ -623,7 +628,7 @@ function updateLightboxSite(){
   lbTitle.textContent = s.title;
   lbOpen.href = href;
   lbPrev.disabled = lbNext.disabled = lbList.length < 2;
-  lbPoster.src = `shots/${s.slug}.jpg`;
+  lbPoster.src = shotHref(s);
   lbPoster.alt = `${s.title} 首页截图`;
 
   lbWrap.classList.remove('ready');

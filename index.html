@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>网站图鉴 · Website Atlas</title>
-<meta name="description" content="38 个网站，一眼看完。真实首页截图，点一下就能预览。">
+<meta name="description" content="38 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="网站图鉴 · Website Atlas">
-<meta property="og:description" content="38 个网站，一眼看完。真实首页截图，点一下就能预览。">
+<meta property="og:description" content="38 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="shots/design-spec-atlas.jpg">
 <style>
@@ -68,43 +68,9 @@ h1,h2,h3,p{margin:0}
 .icon-btn.is-active{background:#f5f5f7;color:#0a0a0b}
 .icon-btn .ico{width:16px;height:16px}
 
-/* ============ cover ============ */
-.cover{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);align-items:center;gap:clamp(32px,5vw,72px);min-height:calc(100vh - var(--bar-h));padding:36px 0 56px}
-.cover-copy{min-width:0}
-.cover-copy h1{font-size:clamp(46px,6.1vw,86px);line-height:1.04;letter-spacing:-.045em;font-weight:750}
-.cover-copy .grad{background:linear-gradient(112deg,#fff 6%,#d6e8ff 42%,#68b5ff 96%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.cover-copy p{margin-top:20px;font-size:clamp(16px,1.4vw,19px);line-height:1.6;color:var(--muted);letter-spacing:.005em}
-.cover-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:30px}
-.btn-primary{
-  display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;
-  background:#f5f5f7;color:#0a0a0b;font-size:14.5px;font-weight:650;letter-spacing:.01em;
-  transition:transform .2s var(--ease),background .2s,box-shadow .2s;
-}
-.btn-primary:hover{background:#fff;transform:translateY(-1px);box-shadow:0 10px 28px rgba(255,255,255,.12)}
-.btn-primary:active{transform:scale(.98)}
-.btn-primary .ico{width:16px;height:16px;stroke-width:2.3}
 .link-btn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 6px;border-radius:8px;font-size:14px;font-weight:600;color:#a1a1a6;transition:color .2s}
 .link-btn:hover{color:#f5f5f7}
 .link-btn .ico{width:15px;height:15px}
-.cover-visual{position:relative;min-width:0}
-.cover-visual::before{
-  content:"";position:absolute;inset:8% 0 -10% 4%;z-index:-1;pointer-events:none;
-  background:radial-gradient(closest-side,rgba(41,151,255,.24),transparent 72%),radial-gradient(closest-side at 85% 80%,rgba(191,90,242,.16),transparent 70%);
-  filter:blur(48px);
-}
-.cover-shot{
-  display:block;width:100%;aspect-ratio:16/10;border-radius:24px;overflow:hidden;background:#17171a;
-  border:1px solid rgba(255,255,255,.12);box-shadow:0 28px 70px rgba(0,0,0,.55);
-  transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .3s;
-}
-.cover-shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .9s var(--ease)}
-.cover-shot:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.22);box-shadow:0 36px 90px rgba(0,0,0,.65)}
-.cover-shot:hover img{transform:scale(1.035)}
-.cover-shot:active{transform:translateY(-1px) scale(.994)}
-.cover-copy > *{animation:rise .7s var(--ease) both}
-.cover-copy > *:nth-child(2){animation-delay:.06s}
-.cover-copy > *:nth-child(3){animation-delay:.12s}
-.cover-visual{animation:rise .8s .08s var(--ease) both}
 
 /* ============ collection ============ */
 .collection-view{padding:44px 0 84px}
@@ -218,7 +184,6 @@ h1,h2,h3,p{margin:0}
 @keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.965)}to{opacity:1;transform:none}}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* ============ responsive ============ */
@@ -230,17 +195,9 @@ h1,h2,h3,p{margin:0}
   .tabs{grid-column:1/-1;grid-row:2;justify-content:flex-start;margin:0 -6px;padding:0 6px}
 }
 @media (max-width:900px){
-  .cover{grid-template-columns:1fr;gap:32px;min-height:0;padding:34px 0 46px}
-  .cover-visual{max-width:620px;width:100%;margin:0 auto}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}
 }
 @media (max-width:620px){
-  .cover{padding:26px 0 38px;gap:26px}
-  .cover-copy h1{font-size:clamp(42px,11vw,54px)}
-  .cover-copy p{margin-top:14px;font-size:15.5px}
-  .cover-actions{margin-top:22px}
-  .btn-primary{height:46px;padding:0 21px;font-size:14px}
-  .cover-shot{border-radius:20px}
   .collection-view{padding:26px 0 60px}
   .col-title-row h1{font-size:clamp(36px,10vw,46px)}
   .col-count{padding-bottom:5px;font-size:12px}
@@ -282,7 +239,6 @@ h1,h2,h3,p{margin:0}
     </symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
     <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></symbol>
     <symbol id="i-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
     <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
@@ -292,7 +248,7 @@ h1,h2,h3,p{margin:0}
 
 <header class="topbar" id="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="./" data-home aria-label="网站图鉴 · 回到封面">
+    <a class="brand" href="./" data-home aria-label="网站图鉴 · 回到首页">
       <span class="brand-mark"><svg aria-hidden="true"><use href="#i-mark"/></svg></span>
       <span>网站图鉴</span>
     </a>
@@ -410,6 +366,7 @@ const CATS = [
 const CAT_MAP = Object.fromEntries(CATS.map(c => [c.id, c]));
 const SITE_MAP = Object.fromEntries(SITES.map(s => [s.slug, s]));
 const TOTAL = SITES.length;
+const HOME_CAT = CATS[0].id;
 
 /* 本地开发时指向同目录下的站点文件夹，线上指向 GitHub Pages */
 const IS_LOCAL = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
@@ -436,8 +393,8 @@ const ico = id => `<svg class="ico" aria-hidden="true"><use href="#${id}"/></svg
 /* ============================================================
    状态
    ============================================================ */
-let current = 'cover';       // 'cover' | 'search' | 合集 id
-let lastView = 'cover';      // 退出搜索后回到哪里
+let current = 'design';      // 'search' | 合集 id（默认直接进入第一个合集）
+let lastView = 'design';     // 退出搜索后回到哪里
 let query = '';
 let visibleList = [];        // 搜索结果 / 当前用于预览切换的列表
 let renderedKey = null;
@@ -476,24 +433,6 @@ function gridHTML(list){
   return `<div class="grid">${list.map((s, i) => cardHTML(s, i)).join('')}</div>`;
 }
 
-function coverHTML(){
-  return `<section class="cover" aria-labelledby="coverTitle">
-    <div class="cover-copy">
-      <h1 id="coverTitle">${TOTAL} 个网站，<br><span class="grad">一眼看完。</span></h1>
-      <p>真实首页截图，点一下就能预览。</p>
-      <div class="cover-actions">
-        <button class="btn-primary" type="button" data-start>开始浏览 ${ico('i-arrow')}</button>
-        <button class="link-btn" type="button" data-random>${ico('i-shuffle')}随机逛一个</button>
-      </div>
-    </div>
-    <div class="cover-visual">
-      <button class="cover-shot" type="button" data-preview="design-spec-atlas" aria-label="实时预览示例网站：网站设计规范图谱">
-        <img src="shots/design-spec-atlas.jpg" alt="网站设计规范图谱 首页截图" width="960" height="600" decoding="async" fetchpriority="high">
-      </button>
-    </div>
-  </section>`;
-}
-
 function collectionHTML(c){
   const list = SITES.filter(s => s.cat === c.id);
   return `<section class="collection-view" style="--c:${c.color}" aria-labelledby="colTitle">
@@ -526,7 +465,6 @@ function filterSites(raw){
 
 function currentList(){
   if (current === 'search') return visibleList;
-  if (current === 'cover') return SITES;
   return SITES.filter(s => s.cat === current);
 }
 
@@ -585,8 +523,8 @@ function syncURL(){
   const params = new URLSearchParams();
   if (current === 'search') {
     if (query.trim()) params.set('q', query.trim());
-    if (lastView !== 'cover' && CAT_MAP[lastView]) params.set('cat', lastView);
-  } else if (current !== 'cover') {
+    if (lastView && CAT_MAP[lastView] && lastView !== HOME_CAT) params.set('cat', lastView);
+  } else if (current !== HOME_CAT) {
     params.set('cat', current);
   }
   const qs = params.toString();
@@ -595,8 +533,8 @@ function syncURL(){
 }
 
 function pageTitle(){
-  if (current === 'cover') return '网站图鉴 · Website Atlas';
   if (current === 'search') return query.trim() ? `搜索：${query.trim()} · 网站图鉴` : '搜索 · 网站图鉴';
+  if (current === HOME_CAT) return '网站图鉴 · Website Atlas';
   return `${CAT_MAP[current].label} · 网站图鉴`;
 }
 
@@ -609,7 +547,7 @@ function render(opts={}){
   } else {
     searchViewEl.hidden = true;
     viewEl.hidden = false;
-    viewEl.innerHTML = current === 'cover' ? coverHTML() : collectionHTML(CAT_MAP[current]);
+    viewEl.innerHTML = collectionHTML(CAT_MAP[current]);
   }
   updateTabs();
   updateSearchButton();
@@ -630,14 +568,6 @@ function setCategory(id){
   render({ scroll: true });
 }
 
-function goCover(){
-  query = '';
-  qEl.value = '';
-  current = 'cover';
-  lastView = 'cover';
-  render({ scroll: true });
-}
-
 function openSearch(initial=''){
   if (current === 'search') { qEl.focus(); qEl.select(); return; }
   lastView = current;
@@ -653,7 +583,7 @@ function closeSearch(){
   if (current !== 'search') return;
   query = '';
   qEl.value = '';
-  current = (lastView && CAT_MAP[lastView]) ? lastView : 'cover';
+  current = (lastView && CAT_MAP[lastView]) ? lastView : HOME_CAT;
   render({ scroll: true });
   searchBtn.focus({ preventScroll: true });
 }
@@ -768,11 +698,9 @@ function randomSite(){
    ============================================================ */
 document.addEventListener('click', e => {
   const home = e.target.closest('[data-home]');
-  if (home) { e.preventDefault(); closeLightbox(true); goCover(); return; }
+  if (home) { e.preventDefault(); closeLightbox(true); setCategory(HOME_CAT); return; }
   const tabBtn = e.target.closest('[data-cat]');
   if (tabBtn) { setCategory(tabBtn.dataset.cat); return; }
-  const start = e.target.closest('[data-start]');
-  if (start) { setCategory(CATS[0].id); return; }
   const clearBtn = e.target.closest('[data-clear-search]');
   if (clearBtn) { clearQuery(); return; }
   const rand = e.target.closest('[data-random]');
@@ -855,11 +783,11 @@ window.addEventListener('scroll', () => {
   const params = new URLSearchParams(location.search);
   const pc = params.get('cat');
   const pq = params.get('q');
-  if (pc && CAT_MAP[pc]) { current = pc; lastView = pc; }
+  current = (pc && CAT_MAP[pc]) ? pc : HOME_CAT;
+  lastView = current;
   if (pq) {
     query = pq;
     qEl.value = pq;
-    lastView = (pc && CAT_MAP[pc]) ? pc : 'cover';
     current = 'search';
   }
   render({ scroll: false });

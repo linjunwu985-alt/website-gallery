@@ -6,14 +6,14 @@
 
 # 网站图鉴 · Website Atlas
 
-一面「一个界面只说一件事」的网站图鉴：27 个真实网站首页截图，点一下就能预览。
+一面「一个界面只说一件事」的网站图鉴：28 个真实网站首页截图，点一下就能预览。
 
 - 在线网站：<https://linjunwu985-alt.github.io/website-gallery/>
-- 覆盖合集：HMI相关设计（2）· 设计规范和组件设计（5）· 游戏相关设计（5）· AI模型相关（2）· 赚钱和用户痛点发掘（13）
+- 覆盖合集：HMI相关设计（2）· 设计规范和组件设计（6）· 游戏相关设计（5）· AI模型相关（2）· 赚钱和用户痛点发掘（13）
 
 <p align="center">
-  <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=money">
-    <img src="preview.jpg" alt="网站图鉴 赚钱和用户痛点发掘 合集页预览" width="100%">
+  <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=spec">
+    <img src="preview.jpg" alt="网站图鉴 设计规范和组件设计 合集页预览" width="100%">
   </a>
 </p>
 
@@ -26,7 +26,7 @@
 | 汽车官网图鉴 | <https://linjunwu985-alt.github.io/china-ev-sites-study/> |
 | 座舱图鉴 · HMI Visual Atlas | <https://linjunwu985-alt.github.io/hmi-visual-atlas/> |
 
-### 设计规范和组件设计（5）
+### 设计规范和组件设计（6）
 
 | 网站 | 地址 |
 | --- | --- |
@@ -35,6 +35,7 @@
 | 适老化产品手册 | <https://linjunwu985-alt.github.io/age-friendly-atlas/> |
 | Motion Pack 12 · 微动效素材包 | <https://linjunwu985-alt.github.io/lottie-rive-motion-pack/> |
 | Apple Slides 演示图库 | <https://linjunwu985-alt.github.io/appleslides-replica/> |
+| 规范精选 · SPEC PICKS | <https://linjunwu985-alt.github.io/design-spec-atlas/> |
 
 ### 游戏相关设计（5）
 
@@ -85,7 +86,7 @@
 
 ```text
 index.html      页面、样式与交互（单文件，无外部依赖）
-shots/          27 个站点的真实首页截图
+shots/          28 个站点的真实首页截图
 entry/          个人主页入口按钮（由个人主页 README 引用）
 preview.jpg     README 合集页预览图
 online.svg      README 顶部在线访问按钮

@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">37 个网站 · 6 个合集</span>
+    <span id="footCount">37 个网站 · 7 个合集</span>
   </div>
 </footer>
 
@@ -306,15 +306,13 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：37 个网站 · 6 个合集
+   数据：37 个网站 · 7 个合集
    ============================================================ */
 const SITES = [
-  {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'design', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
   {slug:'design-spec-atlas', title:'规范精选 · Spec Picks', en:'Spec Picks', cat:'design', desc:'从 614 份网站设计规范里挑出的可视化画册：六个基本功、二十屏精选与全量索引。'},
   {slug:'folio-atlas', title:'Folio Atlas · 3D 作品集技法图鉴', en:'Folio Atlas', cat:'design', desc:'从 500 个 3D 作品集里精选 48 个画面，拆开 three.js、Shader、GSAP、R3F、Lenis、glTF、后期与 WebGPU 8 种技法；每种一页原创图解、交互实验室与真实案例。'},
   {slug:'form-design-index', title:'形序 · 全球设计系统索引', en:'Form Design Index', cat:'design', desc:'569 条设计资料，覆盖中国、海外与精选设计系统，可检索 18,802 个 GitHub 项目。'},
   {slug:'age-friendly-atlas', title:'适老化产品手册', en:'Age-Friendly Atlas', cat:'design', desc:'先调到 72 岁，再看你做的页面：模拟器、对比度工具、标准对照与十个常见坑。'},
-  {slug:'hmi-visual-atlas', title:'座舱图鉴 · HMI Visual Atlas', en:'HMI Visual Atlas', cat:'design', desc:'一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。'},
   {slug:'hmi-design-knowledge', title:'智能座舱交互设计指南', en:'HMI Design Knowledge', cat:'design', desc:'汽车 HMI 交互设计指南：设计模块、练习、作品集与岗位来源。'},
   {slug:'hmi-folio', title:'HMI Folio · 全球车载设计师作品集', en:'HMI Folio', cat:'design', desc:'全球车载 HMI 设计师作品集目录：项目直链、GitHub 参考与设计资料。'},
   {slug:'ludos', title:'LUDOS · 游戏玩法知识库', en:'LUDOS', cat:'design', desc:'64 个玩法机制、六层结构、组合反应堆与多平台榜单。'},
@@ -322,6 +320,9 @@ const SITES = [
   {slug:'game-interaction-atlas', title:'游戏交互技能图鉴', en:'Game Interaction Atlas', cat:'design', desc:'七门游戏设计手艺，一页一个重点：14 张原创矢量图解、21 份精选参考与可带走的验收清单。'},
   {slug:'indie-mechanic-table', title:'机制周期表', en:'Indie Mechanic Table', cat:'design', desc:'36 个独立游戏通用机制、20 条配对规则与设计简报导出。'},
   {slug:'design-atlas', title:'Design Atlas · 设计图鉴', en:'Design Atlas', cat:'design', desc:'一页一个的精品设计图鉴：143 页，聚合 100 个设计站点、40 个 GitHub 项目与 3 座馆中馆，配真实截图与原创示意图。'},
+
+  {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
+  {slug:'hmi-visual-atlas', title:'座舱图鉴 · HMI Visual Atlas', en:'HMI Visual Atlas', cat:'hmi', desc:'一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。'},
 
   {slug:'side-hustle-atlas', title:'副业图鉴 · Side Hustle Atlas', en:'Side Hustle Atlas', cat:'business', desc:'19 份副业榜单、181 项副业逐条拆解、46 个开源项目与五地副业数据。'},
   {slug:'fuye-atlas', title:'副业图谱 · Fuye Atlas', en:'Fuye Atlas', cat:'business', desc:'60 个副业方向 × 83 个 GitHub 项目实测数据 × 9 组全球榜单，数据可重跑。'},
@@ -354,7 +355,8 @@ const SITES = [
 ];
 
 const CATS = [
-  {id:'design',    label:'设计研究',   color:'#0a84ff', desc:'汽车、3D、设计规范、座舱与游戏交互'},
+  {id:'design',    label:'设计研究',   color:'#0a84ff', desc:'3D、设计规范、游戏交互与设计图鉴'},
+  {id:'hmi',       label:'HMI设计',   color:'#00c7be', desc:'汽车官网与智能座舱的 HMI 视觉、模式与交互研究'},
   {id:'business',  label:'副业与经营', color:'#ff9f0a', desc:'副业、摆摊、收入决策、市场验证与项目库'},
   {id:'tool',      label:'工具与图鉴', color:'#30d158', desc:'微动效、AI 与游戏目录'},
   {id:'replica',   label:'复刻与互动', color:'#bf5af2', desc:'授权或学习用途的静态复刻'},

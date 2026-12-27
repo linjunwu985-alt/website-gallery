@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>网站图鉴 · Website Atlas</title>
-<meta name="description" content="33 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta name="description" content="42 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="网站图鉴 · Website Atlas">
-<meta property="og:description" content="33 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta property="og:description" content="42 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="shots/china-ev-sites-study.jpg">
 <style>
@@ -266,7 +266,7 @@ h1,h2,h3,p{margin:0}
     <div class="search-bar">
       <div class="search-field" id="searchField">
         <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
-        <input id="q" type="search" placeholder="搜索 33 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
+        <input id="q" type="search" placeholder="搜索 42 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
         <button class="search-clear" id="qClear" type="button" aria-label="清空搜索" hidden><svg class="ico"><use href="#i-x"/></svg></button>
       </div>
       <button class="search-cancel" id="searchCancel" type="button">取消</button>
@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">33 个网站 · 6 个合集</span>
+    <span id="footCount">42 个网站 · 7 个合集</span>
   </div>
 </footer>
 
@@ -306,7 +306,7 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：33 个网站 · 6 个合集
+   数据：42 个网站 · 7 个合集
    ============================================================ */
 const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
@@ -322,6 +322,11 @@ const SITES = [
   {slug:'appleslides-replica', title:'Apple Slides 演示图库', en:'Apple Slides Study Replica', cat:'spec', desc:'Apple 发布会幻灯片页面的静态学习复刻，便当格布局与时间/分类筛选。'},
   {slug:'design-spec-atlas', title:'规范精选 · SPEC PICKS', en:'Spec Picks', cat:'spec', desc:'从 614 份网站设计规范里挑出的可视化画册：六个设计基本功、二十屏精选与全量索引，一屏一份。'},
   {slug:'visual-atlas', title:'VISUAL ATLAS · 全球视觉精品图鉴', en:'Visual Atlas', cat:'spec', desc:'305 个纹理、界面、品牌、着色器与创意工作室网站的真实截图画廊：12 个视觉星区、121 种细分风格，附 8 组可复制的 CSS 纹理配方与实时预览。'},
+  {slug:'texture-atlas-500', title:'Texture Atlas · 500 个纹理背景网站', en:'Texture Atlas', cat:'spec', desc:'16 类背景语言与 500 个有纹理背景的网站索引：点阵纸、方格蓝图、纸感印刷、半调像素、渐变与 3D，可搜索、筛选与收藏。'},
+  {slug:'web-gems-1000', title:'Web Gems 1000 · 全球精品网站画廊', en:'Web Gems 1000', cat:'spec', desc:'1000 个视觉与动效出色的网站，配首页实拍截图、中文亮点、六类筛选与预览。'},
+  {slug:'linjun-hub', title:'Linjun Hub · 全球精品网站灵感集', en:'Linjun Hub', cat:'spec', desc:'8,481 条假 3D / 真 3D / AI / 创意网站链接的静态聚合站，沿用 linjun-blog 的设计系统。'},
+  {slug:'ai-top1000', title:'AI1000 · 全球 AI 精品画廊', en:'AI1000', cat:'spec', desc:'1000 件 AI 网站、开源项目、模型与在线 Demo 的视觉画廊，每个链接逐一核实。'},
+  {slug:'linjun-gallery', title:'Linjun Gallery · 全球 AI 与 3D 作品画廊', en:'Linjun Gallery', cat:'spec', desc:'1000 个值得打开的 AI 与 3D 网站与项目，每一张封面都是真实截图，支持看大图与直达链接。'},
 
   {slug:'ai-game-remakes-visual', title:'AI 游戏复刻目录', en:'AI Game Remakes Visual', cat:'game', desc:'带缩略图、玩法说明与直达链接的 AI 制作 / 复刻游戏可视化目录，数据可回溯源码。'},
   {slug:'game-interaction-atlas', title:'游戏交互技能图鉴', en:'Game Interaction Atlas', cat:'game', desc:'七门游戏设计手艺，一页一个重点：14 张原创矢量图解、21 份精选参考与可带走的验收清单。'},
@@ -331,6 +336,7 @@ const SITES = [
 
   {slug:'overseas-subscription-atlas', title:'海外订阅图鉴', en:'Overseas Subscription Atlas', cat:'ai', desc:'网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单的可视化图鉴。'},
   {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'ai', desc:'316 件 AI 精品、9 座展馆的视觉博物馆：31 幅 AI Skill 原创插画，09 展馆收录 Orca、VibeX 等 14 个多机器人总控项目，一页一个重点。'},
+  {slug:'skill-gallery', title:'Skill Gallery · 精品 AI 技能图鉴', en:'Skill Gallery', cat:'ai', desc:'AI 编程技能的可视化图鉴：Matt Pocock × 土豆姐 pstack 方法论、40 件精品细读、122 张程序化 SVG 封面与 17,735 条全量目录。'},
 
   {slug:'side-income-atlas', title:'副业与收入图鉴', en:'Side Income Atlas', cat:'money', desc:'把收入决策、闲鱼细分验证、副业图鉴、副业图谱、摆摊指南、问题经济学与 GitHub 副业项目放在同一个入口。'},
   {slug:'ecom-true-profit', title:'真实电商利润台', en:'Ecom True Profit', cat:'money', desc:'平台费、广告与退货之后，一件商品还剩多少利润：利润瀑布、费率对比、退货敏感度与 SKU 体检。'},
@@ -346,7 +352,11 @@ const SITES = [
   {slug:'fuye-atlas', title:'副业图谱 · Fuye Atlas', en:'Fuye Atlas', cat:'money', desc:'60 个副业方向 × 83 个 GitHub 项目实测数据 × 9 组全球榜单，数据可重跑。'},
   {slug:'shengcai-atlas', title:'生财罗盘 · 副业与赚钱思路全景', en:'Shengcai Atlas', cat:'money', desc:'12 个副业专题站合并成一张生财地图：看全景、找问题、验证需求、做决策、选路径、算真账，附机会扫描器。'},
 
-  {slug:'zhixing-education', title:'知性 · 成长说明书', en:'Zhixing Education', cat:'survival', desc:'身体、关系与青春期健康的可视化知识图鉴：深空钴蓝首屏、五张整屏真实摄影图版（身体 / 成长 / 关系 / 防护 / 求助），一屏只讲一件事。'}
+  {slug:'zhixing-education', title:'知性 · 成长说明书', en:'Zhixing Education', cat:'survival', desc:'身体、关系与青春期健康的可视化知识图鉴：深空钴蓝首屏、五张整屏真实摄影图版（身体 / 成长 / 关系 / 防护 / 求助），一屏只讲一件事。'},
+
+  {slug:'linjun-home', title:'吴林骏 · 个人网站', en:'Linjun Home', cat:'blog', desc:'吴林骏的个人网站：游戏交互设计师，7 年 MOBA 交互经验，关注复杂系统、智能座舱 HMI 与知识库。'},
+  {slug:'linjun-blog', title:'Linjun Blog · 个人博客与作品集', en:'Linjun Blog', cat:'blog', path:'website-gallery/linjun-blog/', desc:'吴林骏的个人博客与作品集：游戏交互、智能座舱与复杂系统设计的复盘、方法与调研笔记。'},
+  {slug:'orbit-blog', title:'ORBIT 轨道日志', en:'Orbit Blog', cat:'blog', desc:'关于设计、工程与 AI 的独立博客：在代码与想象之间，记录思想的轨道。'}
 ];
 
 const CATS = [
@@ -355,7 +365,8 @@ const CATS = [
   {id:'game', label:'游戏相关设计',       color:'#ff9f0a', desc:'玩法机制、游戏交互、AI 复刻与游戏设计研究'},
   {id:'ai',   label:'AI模型相关',         color:'#bf5af2', desc:'AI 模型、AI 应用与模型工具图鉴'},
   {id:'money', label:'赚钱和用户痛点发掘', color:'#30d158', desc:'副业、收入决策、电商利润与用户痛点发掘'},
-  {id:'survival', label:'生存相关知识', color:'#ff375f', desc:'身体、关系、安全与健康：每个人都需要知道的生存与成长知识'}
+  {id:'survival', label:'生存相关知识', color:'#ff375f', desc:'身体、关系、安全与健康：每个人都需要知道的生存与成长知识'},
+  {id:'blog', label:'个人博客网站', color:'#5e5ce6', desc:'个人主页、博客与长期写作：记录设计、工程与生活'}
 ];
 
 const CAT_MAP = Object.fromEntries(CATS.map(c => [c.id, c]));

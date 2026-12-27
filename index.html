@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>网站图鉴 · Website Atlas</title>
-<meta name="description" content="HMI设计网站图鉴：2 个真实网站首页截图，一个界面只看一个合集，点一下就能实时预览。">
+<meta name="description" content="7 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="网站图鉴 · Website Atlas">
-<meta property="og:description" content="HMI设计网站图鉴：2 个真实网站首页截图，一个界面只看一个合集，点一下就能实时预览。">
+<meta property="og:description" content="7 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="shots/china-ev-sites-study.jpg">
 <style>
@@ -266,7 +266,7 @@ h1,h2,h3,p{margin:0}
     <div class="search-bar">
       <div class="search-field" id="searchField">
         <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
-        <input id="q" type="search" placeholder="搜索 2 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
+        <input id="q" type="search" placeholder="搜索 7 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
         <button class="search-clear" id="qClear" type="button" aria-label="清空搜索" hidden><svg class="ico"><use href="#i-x"/></svg></button>
       </div>
       <button class="search-cancel" id="searchCancel" type="button">取消</button>
@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">2 个网站 · 1 个合集</span>
+    <span id="footCount">7 个网站 · 2 个合集</span>
   </div>
 </footer>
 
@@ -306,15 +306,22 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：2 个网站 · 1 个合集
+   数据：7 个网站 · 2 个合集
    ============================================================ */
 const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
-  {slug:'hmi-visual-atlas', title:'座舱图鉴 · HMI Visual Atlas', en:'HMI Visual Atlas', cat:'hmi', desc:'一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。'}
+  {slug:'hmi-visual-atlas', title:'座舱图鉴 · HMI Visual Atlas', en:'HMI Visual Atlas', cat:'hmi', desc:'一屏一张原创矢量插画：16 个座舱视觉故事 + 97 张模式图鉴，覆盖 80 条 HMI 模式与 17 个 AI Agent 阶段。'},
+
+  {slug:'folio-atlas', title:'Folio Atlas · 3D 作品集技法图鉴', en:'Folio Atlas', cat:'spec', desc:'从 500 个 3D 作品集里精选 48 个画面，拆开 three.js、Shader、GSAP、R3F、Lenis、glTF、后期与 WebGPU 8 种技法；每种一页原创图解、交互实验室与真实案例。'},
+  {slug:'form-design-index', title:'形序 · 全球设计系统索引', en:'Form Design Index', cat:'spec', desc:'569 条设计资料，覆盖中国、海外与精选设计系统，可检索 18,802 个 GitHub 项目。'},
+  {slug:'age-friendly-atlas', title:'适老化产品手册', en:'Age-Friendly Atlas', cat:'spec', desc:'先调到 72 岁，再看你做的页面：模拟器、对比度工具、标准对照与十个常见坑。'},
+  {slug:'lottie-rive-motion-pack', title:'Motion Pack 12 · 微动效素材包', en:'Lottie / Rive Motion Pack', cat:'spec', desc:'12 个可交互 Lottie 微动效素材，附实时预览台、接入代码与三道质检记录。'},
+  {slug:'appleslides-replica', title:'Apple Slides 演示图库', en:'Apple Slides Study Replica', cat:'spec', desc:'Apple 发布会幻灯片页面的静态学习复刻，便当格布局与时间/分类筛选。'}
 ];
 
 const CATS = [
-  {id:'hmi', label:'HMI设计', color:'#00c7be', desc:'汽车官网与智能座舱的 HMI 视觉、模式与交互研究'}
+  {id:'hmi',  label:'HMI设计',           color:'#00c7be', desc:'汽车官网与智能座舱的 HMI 视觉、模式与交互研究'},
+  {id:'spec', label:'设计规范和组件设计', color:'#0a84ff', desc:'设计规范、设计系统、组件与可复用的视觉方法'}
 ];
 
 const CAT_MAP = Object.fromEntries(CATS.map(c => [c.id, c]));

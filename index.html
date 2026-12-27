@@ -380,7 +380,7 @@ function siteHref(s){
   return 'https://linjunwu985-alt.github.io/' + s.slug + '/';
 }
 /* 更新过的首页截图带版本号，避免旧图被缓存 */
-const SHOT_V = { 'folio-atlas': '20261227b' };
+const SHOT_V = { 'folio-atlas': '20261227b', 'game-interaction-atlas': '20261228' };
 function shotHref(s){
   return `shots/${s.slug}.jpg${SHOT_V[s.slug] ? '?v=' + SHOT_V[s.slug] : ''}`;
 }

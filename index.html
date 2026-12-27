@@ -327,7 +327,7 @@ const SITES = [
   {slug:'ludos', title:'LUDOS · 玩法机制视觉图谱', en:'LUDOS', cat:'game', path:'ludos/lexicon/', desc:'64 个核心玩法机制、64 张来自真实游戏的高清主视觉，一屏只讲一个机制，按六个层级浏览与搜索。'},
 
   {slug:'overseas-subscription-atlas', title:'海外订阅图鉴', en:'Overseas Subscription Atlas', cat:'ai', desc:'网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单的可视化图鉴。'},
-  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'ai', desc:'310 件 AI 精品、9 座展馆的可视化视觉博物馆：每页一个重点，每件展品一页独立展签。'},
+  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'ai', desc:'316 件 AI 精品、9 座展馆的视觉博物馆：31 幅 AI Skill 原创插画，09 展馆收录 Orca、VibeX 等 14 个多机器人总控项目，一页一个重点。'},
 
   {slug:'side-income-atlas', title:'副业与收入图鉴', en:'Side Income Atlas', cat:'money', desc:'把收入决策、闲鱼细分验证、副业图鉴、副业图谱、摆摊指南、问题经济学与 GitHub 副业项目放在同一个入口。'},
   {slug:'ecom-true-profit', title:'真实电商利润台', en:'Ecom True Profit', cat:'money', desc:'平台费、广告与退货之后，一件商品还剩多少利润：利润瀑布、费率对比、退货敏感度与 SKU 体检。'},
@@ -366,7 +366,7 @@ function siteHref(s){
   return 'https://linjunwu985-alt.github.io/' + s.slug + '/';
 }
 /* 更新过的首页截图带版本号，避免旧图被缓存 */
-const SHOT_V = {'lottie-rive-motion-pack': 2};
+const SHOT_V = {'lottie-rive-motion-pack': 2, 'ai-atlas': 2};
 function shotHref(s){
   return `shots/${s.slug}.jpg${SHOT_V[s.slug] ? '?v=' + SHOT_V[s.slug] : ''}`;
 }

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>网站图鉴 · Website Atlas</title>
-<meta name="description" content="14 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta name="description" content="26 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="网站图鉴 · Website Atlas">
-<meta property="og:description" content="14 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta property="og:description" content="26 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="shots/china-ev-sites-study.jpg">
 <style>
@@ -266,7 +266,7 @@ h1,h2,h3,p{margin:0}
     <div class="search-bar">
       <div class="search-field" id="searchField">
         <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
-        <input id="q" type="search" placeholder="搜索 14 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
+        <input id="q" type="search" placeholder="搜索 26 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
         <button class="search-clear" id="qClear" type="button" aria-label="清空搜索" hidden><svg class="ico"><use href="#i-x"/></svg></button>
       </div>
       <button class="search-cancel" id="searchCancel" type="button">取消</button>
@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">14 个网站 · 3 个合集</span>
+    <span id="footCount">26 个网站 · 4 个合集</span>
   </div>
 </footer>
 
@@ -306,7 +306,7 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：14 个网站 · 3 个合集
+   数据：26 个网站 · 4 个合集
    ============================================================ */
 const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
@@ -324,13 +324,27 @@ const SITES = [
   {slug:'indie-mechanic-table', title:'机制周期表', en:'Indie Mechanic Table', cat:'game', desc:'36 个独立游戏通用机制、20 条配对规则与设计简报导出。'},
   {slug:'ludos', title:'LUDOS · 玩法机制视觉图谱', en:'LUDOS', cat:'game', path:'ludos/lexicon/', desc:'64 个核心玩法机制、64 张来自真实游戏的高清主视觉，一屏只讲一个机制，按六个层级浏览与搜索。'},
   {slug:'overseas-subscription-atlas', title:'海外订阅图鉴', en:'Overseas Subscription Atlas', cat:'game', desc:'网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单的可视化图鉴。'},
-  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'game', desc:'310 件 AI 精品、9 座展馆的可视化视觉博物馆：每页一个重点，每件展品一页独立展签。'}
+  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'game', desc:'310 件 AI 精品、9 座展馆的可视化视觉博物馆：每页一个重点，每件展品一页独立展签。'},
+
+  {slug:'side-income-atlas', title:'副业与收入图鉴', en:'Side Income Atlas', cat:'money', desc:'把收入决策、闲鱼细分验证、副业图鉴、副业图谱、摆摊指南、问题经济学与 GitHub 副业项目放在同一个入口。'},
+  {slug:'ecom-true-profit', title:'真实电商利润台', en:'Ecom True Profit', cat:'money', desc:'平台费、广告与退货之后，一件商品还剩多少利润：利润瀑布、费率对比、退货敏感度与 SKU 体检。'},
+  {slug:'complaint-cluster-local-tools', title:'抱怨小票 · 差评聚类工具', en:'Complaint Cluster Local Tools', cat:'money', desc:'把差评粘进来，本地分成 6 类抱怨、算出机会分，再把最值得做的小工具写成一张可验证的范围卡。'},
+  {slug:'unmet-needs-wall', title:'消费者未满足需求墙', en:'Unmet Needs Wall', cat:'money', desc:'把六类消费者痛点贴上墙：按类别与品类筛选，找出跨品牌重复的问题，并给机会点打分。'},
+  {slug:'career-skill-atlas', title:'职图 Atlas · 全球职业能力地图', en:'Career Skill Atlas', cat:'money', desc:'探索 132 个中文岗位、35 个岗位族、16 类能力与 14 种企业付费结果，比较岗位并查询全球职业资料。'},
+  {slug:'github-side-projects', title:'GitHub 副业项目图鉴', en:'GitHub Side Projects', cat:'money', desc:'按副业方向、上手门槛与交付方式查找 2,000 个 GitHub 应用与源码，浏览项目配图、网站与演示。'},
+  {slug:'problem-economy', title:'赚钱，是解决问题', en:'The Problem Economy', cat:'money', desc:'一份把「赚钱」拆成公式、维度、视角与练习的科学手册：价值公式、根本需求、十项体检与验证闭环。'},
+  {slug:'income-decision-site', title:'收入决策站 · 原型', en:'Income Decision Site', cat:'money', path:'income-decision-site/prototype/', desc:'这个副业或这单活值不值得做：填资源约束、比较赚钱路径、看失败案例与思维模型，带走一个 4 周内能做完的小实验。'},
+  {slug:'xianyu-niche-validator', title:'闲鱼细分市场验证台', en:'Xianyu Niche Validator', cat:'money', desc:'20 个闲鱼细分市场按 7 级证据阶梯排开，配合手动抽样记录挂牌价、想要人数与卖掉标识，判断要不要继续抽样。'},
+  {slug:'stall-guide', title:'摆摊指南', en:'Stall Guide', cat:'money', desc:'从选品到收摊：14 篇实战手册、六大洲 18 城市集案例、GitHub 项目与 7 个经营工具。'},
+  {slug:'side-hustle-atlas', title:'副业图鉴 · Side Hustle Atlas', en:'Side Hustle Atlas', cat:'money', desc:'19 份副业榜单、181 项副业逐条拆解、46 个开源项目与五地副业数据。'},
+  {slug:'fuye-atlas', title:'副业图谱 · Fuye Atlas', en:'Fuye Atlas', cat:'money', desc:'60 个副业方向 × 83 个 GitHub 项目实测数据 × 9 组全球榜单，数据可重跑。'}
 ];
 
 const CATS = [
   {id:'hmi',  label:'HMI设计',           color:'#00c7be', desc:'汽车官网与智能座舱的 HMI 视觉、模式与交互研究'},
   {id:'spec', label:'设计规范和组件设计', color:'#0a84ff', desc:'设计规范、设计系统、组件与可复用的视觉方法'},
-  {id:'game', label:'游戏相关设计',       color:'#ff9f0a', desc:'玩法机制、游戏交互、AI 复刻与游戏设计研究'}
+  {id:'game', label:'游戏相关设计',       color:'#ff9f0a', desc:'玩法机制、游戏交互、AI 复刻与游戏设计研究'},
+  {id:'money', label:'赚钱和用户痛点发掘', color:'#30d158', desc:'副业、收入决策、电商利润与用户痛点发掘'}
 ];
 
 const CAT_MAP = Object.fromEntries(CATS.map(c => [c.id, c]));

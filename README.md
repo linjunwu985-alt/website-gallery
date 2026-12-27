@@ -6,14 +6,14 @@
 
 # 网站图鉴 · Website Atlas
 
-一面「一个界面只说一件事」的网站图鉴：14 个真实网站首页截图，点一下就能预览。
+一面「一个界面只说一件事」的网站图鉴：26 个真实网站首页截图，点一下就能预览。
 
 - 在线网站：<https://linjunwu985-alt.github.io/website-gallery/>
-- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（7）
+- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（7）· 赚钱和用户痛点发掘（12）
 
 <p align="center">
-  <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=game">
-    <img src="preview.jpg" alt="网站图鉴 游戏相关设计 合集页预览" width="100%">
+  <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=money">
+    <img src="preview.jpg" alt="网站图鉴 赚钱和用户痛点发掘 合集页预览" width="100%">
   </a>
 </p>
 
@@ -48,9 +48,26 @@
 | 海外订阅图鉴 | <https://linjunwu985-alt.github.io/overseas-subscription-atlas/> |
 | AI ATLAS · 视觉志 | <https://linjunwu985-alt.github.io/ai-atlas/> |
 
+### 赚钱和用户痛点发掘（12）
+
+| 网站 | 地址 |
+| --- | --- |
+| 副业与收入图鉴 | <https://linjunwu985-alt.github.io/side-income-atlas/> |
+| 真实电商利润台 | <https://linjunwu985-alt.github.io/ecom-true-profit/> |
+| 抱怨小票 · 差评聚类工具 | <https://linjunwu985-alt.github.io/complaint-cluster-local-tools/> |
+| 消费者未满足需求墙 | <https://linjunwu985-alt.github.io/unmet-needs-wall/> |
+| 职图 Atlas · 全球职业能力地图 | <https://linjunwu985-alt.github.io/career-skill-atlas/> |
+| GitHub 副业项目图鉴 | <https://linjunwu985-alt.github.io/github-side-projects/> |
+| 赚钱，是解决问题 | <https://linjunwu985-alt.github.io/problem-economy/> |
+| 收入决策站 · 原型 | <https://linjunwu985-alt.github.io/income-decision-site/prototype/> |
+| 闲鱼细分市场验证台 | <https://linjunwu985-alt.github.io/xianyu-niche-validator/> |
+| 摆摊指南 | <https://linjunwu985-alt.github.io/stall-guide/> |
+| 副业图鉴 · Side Hustle Atlas | <https://linjunwu985-alt.github.io/side-hustle-atlas/> |
+| 副业图谱 · Fuye Atlas | <https://linjunwu985-alt.github.io/fuye-atlas/> |
+
 ## 设计原则：一个界面只说一件事
 
-- **首页**：没有独立封面页，打开直接进入「HMI设计」合集；顶部胶囊切换 3 个合集，只有一个合集时自动隐藏切换条。
+- **首页**：没有独立封面页，打开直接进入「HMI设计」合集；顶部胶囊切换 4 个合集，只有一个合集时自动隐藏切换条。
 - **合集**：一次只展示一个合集。大标题 + 一句说明 + 大图网格，没有侧栏、统计条和多层信息。
 - **卡片**：只保留首页截图和网站名称；悬停出现「实时预览」，标题右侧的 `↗` 直达原站。
 - **搜索**：独立一页，只做搜索这一件事；`/` 或 `⌘K` 打开，`Esc` 清空 / 退出。
@@ -62,7 +79,7 @@
 
 ```text
 index.html      页面、样式与交互（单文件，无外部依赖）
-shots/          14 个站点的真实首页截图
+shots/          26 个站点的真实首页截图
 entry/          个人主页入口横幅与按钮（由个人主页 README 引用）
 preview.jpg     README 合集页预览图
 online.svg      README 顶部在线访问按钮
@@ -72,7 +89,7 @@ online.svg      README 顶部在线访问按钮
 ## 新增或更新站点
 
 1. 将 `960×600` 的首页截图放到 `shots/<slug>.jpg`。
-2. 在 `index.html` 的 `SITES` 中新增一条记录：`slug / title / en / cat / desc`；如入口不是站点根路径，可加 `path`（例如 `ludos/lexicon/`）。
+2. 在 `index.html` 的 `SITES` 中新增一条记录：`slug / title / en / cat / desc`；如入口不是站点根路径，可加 `path`（例如 `ludos/lexicon/`、`income-decision-site/prototype/`）。
 3. 如属于新合集，在 `CATS` 中补充分类的 `id / label / color / desc`；多于一个合集时顶部切换条会自动出现。
 
 部署方式保持不变：更新 `main` 分支后由 GitHub Pages 自动发布。

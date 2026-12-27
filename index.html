@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">26 个网站 · 4 个合集</span>
+    <span id="footCount">26 个网站 · 5 个合集</span>
   </div>
 </footer>
 
@@ -306,7 +306,7 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：26 个网站 · 4 个合集
+   数据：26 个网站 · 5 个合集
    ============================================================ */
 const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
@@ -323,8 +323,9 @@ const SITES = [
   {slug:'social-casino-teardown', title:'休闲博彩拆解', en:'Social Casino Teardown', cat:'game', desc:'10 款游戏 × 9 个模型 × 42 个维度的痛点与策略拆解，430 个判断标注证据等级。'},
   {slug:'indie-mechanic-table', title:'机制周期表', en:'Indie Mechanic Table', cat:'game', desc:'36 个独立游戏通用机制、20 条配对规则与设计简报导出。'},
   {slug:'ludos', title:'LUDOS · 玩法机制视觉图谱', en:'LUDOS', cat:'game', path:'ludos/lexicon/', desc:'64 个核心玩法机制、64 张来自真实游戏的高清主视觉，一屏只讲一个机制，按六个层级浏览与搜索。'},
-  {slug:'overseas-subscription-atlas', title:'海外订阅图鉴', en:'Overseas Subscription Atlas', cat:'game', desc:'网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单的可视化图鉴。'},
-  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'game', desc:'310 件 AI 精品、9 座展馆的可视化视觉博物馆：每页一个重点，每件展品一页独立展签。'},
+
+  {slug:'overseas-subscription-atlas', title:'海外订阅图鉴', en:'Overseas Subscription Atlas', cat:'ai', desc:'网络工具、设备与账号隔离、海外 Apple ID / 谷歌账号、礼品卡兑换与避坑清单的可视化图鉴。'},
+  {slug:'ai-atlas', title:'AI ATLAS · 视觉志', en:'AI Atlas', cat:'ai', desc:'310 件 AI 精品、9 座展馆的可视化视觉博物馆：每页一个重点，每件展品一页独立展签。'},
 
   {slug:'side-income-atlas', title:'副业与收入图鉴', en:'Side Income Atlas', cat:'money', desc:'把收入决策、闲鱼细分验证、副业图鉴、副业图谱、摆摊指南、问题经济学与 GitHub 副业项目放在同一个入口。'},
   {slug:'ecom-true-profit', title:'真实电商利润台', en:'Ecom True Profit', cat:'money', desc:'平台费、广告与退货之后，一件商品还剩多少利润：利润瀑布、费率对比、退货敏感度与 SKU 体检。'},
@@ -344,6 +345,7 @@ const CATS = [
   {id:'hmi',  label:'HMI设计',           color:'#00c7be', desc:'汽车官网与智能座舱的 HMI 视觉、模式与交互研究'},
   {id:'spec', label:'设计规范和组件设计', color:'#0a84ff', desc:'设计规范、设计系统、组件与可复用的视觉方法'},
   {id:'game', label:'游戏相关设计',       color:'#ff9f0a', desc:'玩法机制、游戏交互、AI 复刻与游戏设计研究'},
+  {id:'ai',   label:'AI模型相关',         color:'#bf5af2', desc:'AI 模型、AI 应用与模型工具图鉴'},
   {id:'money', label:'赚钱和用户痛点发掘', color:'#30d158', desc:'副业、收入决策、电商利润与用户痛点发掘'}
 ];
 

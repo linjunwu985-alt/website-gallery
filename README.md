@@ -9,7 +9,7 @@
 一面「一个界面只说一件事」的网站图鉴：26 个真实网站首页截图，点一下就能预览。
 
 - 在线网站：<https://linjunwu985-alt.github.io/website-gallery/>
-- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（7）· 赚钱和用户痛点发掘（12）
+- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（5）· AI模型相关（2）· 赚钱和用户痛点发掘（12）
 
 <p align="center">
   <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=money">
@@ -36,7 +36,7 @@
 | Motion Pack 12 · 微动效素材包 | <https://linjunwu985-alt.github.io/lottie-rive-motion-pack/> |
 | Apple Slides 演示图库 | <https://linjunwu985-alt.github.io/appleslides-replica/> |
 
-### 游戏相关设计（7）
+### 游戏相关设计（5）
 
 | 网站 | 地址 |
 | --- | --- |
@@ -45,6 +45,11 @@
 | 休闲博彩拆解 | <https://linjunwu985-alt.github.io/social-casino-teardown/> |
 | 机制周期表 | <https://linjunwu985-alt.github.io/indie-mechanic-table/> |
 | LUDOS · 玩法机制视觉图谱 | <https://linjunwu985-alt.github.io/ludos/lexicon/> |
+
+### AI模型相关（2）
+
+| 网站 | 地址 |
+| --- | --- |
 | 海外订阅图鉴 | <https://linjunwu985-alt.github.io/overseas-subscription-atlas/> |
 | AI ATLAS · 视觉志 | <https://linjunwu985-alt.github.io/ai-atlas/> |
 
@@ -67,7 +72,7 @@
 
 ## 设计原则：一个界面只说一件事
 
-- **首页**：没有独立封面页，打开直接进入「HMI设计」合集；顶部胶囊切换 4 个合集，只有一个合集时自动隐藏切换条。
+- **首页**：没有独立封面页，打开直接进入「HMI设计」合集；顶部胶囊切换 5 个合集，只有一个合集时自动隐藏切换条。
 - **合集**：一次只展示一个合集。大标题 + 一句说明 + 大图网格，没有侧栏、统计条和多层信息。
 - **卡片**：只保留首页截图和网站名称；悬停出现「实时预览」，标题右侧的 `↗` 直达原站。
 - **搜索**：独立一页，只做搜索这一件事；`/` 或 `⌘K` 打开，`Esc` 清空 / 退出。

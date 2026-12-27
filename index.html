@@ -550,15 +550,15 @@ body.modal-open .modal-foot{color:#6e6e73}
         <div class="hero-visual" aria-label="精选网站幻灯片">
           <div class="fan">
             <button type="button" class="fan-card fan-left" data-preview="china-ev-sites-study" aria-label="预览 汽车官网图鉴">
-              <img src="shots/china-ev-sites-study.jpg" alt="" width="960" height="600" loading="eager" decoding="async">
+              <img src="shots/china-ev-sites-study.jpg" alt="" width="960" height="600" loading="eager" decoding="sync">
               <span class="fan-tag"><span>汽车官网图鉴</span><span>01</span></span>
             </button>
             <button type="button" class="fan-card fan-center" data-preview="appleslides-replica" aria-label="预览 Apple Slides 演示图库">
-              <img src="shots/appleslides-replica.jpg" alt="" width="960" height="600" loading="eager" decoding="async">
+              <img src="shots/appleslides-replica.jpg" alt="" width="960" height="600" loading="eager" decoding="sync">
               <span class="fan-tag"><span>Apple Slides 演示图库</span><span>29</span></span>
             </button>
             <button type="button" class="fan-card fan-right" data-preview="her-archive-gallery" aria-label="预览 她的四季 · Her Archive">
-              <img src="shots/her-archive-gallery.jpg" alt="" width="960" height="600" loading="eager" decoding="async">
+              <img src="shots/her-archive-gallery.jpg" alt="" width="960" height="600" loading="eager" decoding="sync">
               <span class="fan-tag"><span>她的四季 · Her Archive</span><span>37</span></span>
             </button>
           </div>
@@ -794,7 +794,7 @@ function renderControls(){
       ? ['appleslides-replica','china-ev-sites-study','her-archive-gallery','orbit-blog']
       : list.slice(0, 3).map(s => s.slug);
     return `<button type="button" class="deck${isAll ? ' deck-all' : ''}" data-filter="${cat.id}" aria-pressed="false" style="--cat:${cat.color}" aria-label="筛选 ${isAll ? '全部网站' : cat.label}，${list.length} 个">
-      <span class="deck-art" aria-hidden="true">${picks.map(slug => `<img src="shots/${slug}.jpg" alt="" loading="eager" decoding="async">`).join('')}</span>
+      <span class="deck-art" aria-hidden="true">${picks.map(slug => `<img src="shots/${slug}.jpg" alt="" loading="eager" decoding="sync">`).join('')}</span>
       <span class="deck-info"><span class="deck-name"><i class="deck-dot"></i>${isAll ? '全部网站' : cat.label}</span><span class="deck-count">${list.length}</span></span>
     </button>`;
   };
@@ -830,7 +830,7 @@ function cardHTML(s, i){
   const no = String(SITE_NO[s.slug]).padStart(2, '0');
   return `<article class="tile${seen.has(s.slug) ? ' seen' : ''}" data-slug="${s.slug}" style="--cat:${c.color};--i:${Math.min(i, 12)}">
     <div class="tile-media">
-      <img src="shots/${s.slug}.jpg" alt="${esc(s.title)} 首页截图" width="960" height="600" loading="eager" decoding="async"${SITE_NO[s.slug] <= 3 ? ' fetchpriority="high"' : ''}>
+      <img src="shots/${s.slug}.jpg" alt="${esc(s.title)} 首页截图" width="960" height="600" loading="eager" decoding="sync"${SITE_NO[s.slug] <= 3 ? ' fetchpriority="high"' : ''}>
       <span class="tile-scrim" aria-hidden="true"></span>
       <span class="tile-top">
         <span class="tile-cat"><i></i>${c.label}</span>

@@ -10,7 +10,7 @@
 <meta property="og:title" content="网站图鉴 · Website Atlas">
 <meta property="og:description" content="37 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
-<link rel="preload" as="image" href="shots/design-spec-atlas.jpg">
+<link rel="preload" as="image" href="shots/design-spec-atlas.jpg?v=20261228">
 <style>
 :root{
   --bg:#0a0a0b;
@@ -380,7 +380,7 @@ function siteHref(s){
   return 'https://linjunwu985-alt.github.io/' + s.slug + '/';
 }
 /* 更新过的首页截图带版本号，避免旧图被缓存 */
-const SHOT_V = { 'folio-atlas': '20261227b', 'game-interaction-atlas': '20261228' };
+const SHOT_V = { 'folio-atlas': '20261227b', 'game-interaction-atlas': '20261228', 'design-spec-atlas': '20261228' };
 function shotHref(s){
   return `shots/${s.slug}.jpg${SHOT_V[s.slug] ? '?v=' + SHOT_V[s.slug] : ''}`;
 }

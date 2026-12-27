@@ -6,14 +6,14 @@
 
 # 网站图鉴 · Website Atlas
 
-一面「一个界面只说一件事」的网站图鉴：7 个真实网站首页截图，点一下就能预览。
+一面「一个界面只说一件事」的网站图鉴：12 个真实网站首页截图，点一下就能预览。
 
 - 在线网站：<https://linjunwu985-alt.github.io/website-gallery/>
-- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）
+- 覆盖合集：HMI设计（2）· 设计规范和组件设计（5）· 游戏相关设计（5）
 
 <p align="center">
-  <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=spec">
-    <img src="preview.jpg" alt="网站图鉴 设计规范和组件设计 合集页预览" width="100%">
+  <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=game">
+    <img src="preview.jpg" alt="网站图鉴 游戏相关设计 合集页预览" width="100%">
   </a>
 </p>
 
@@ -36,9 +36,19 @@
 | Motion Pack 12 · 微动效素材包 | <https://linjunwu985-alt.github.io/lottie-rive-motion-pack/> |
 | Apple Slides 演示图库 | <https://linjunwu985-alt.github.io/appleslides-replica/> |
 
+### 游戏相关设计（5）
+
+| 网站 | 地址 |
+| --- | --- |
+| AI 游戏复刻目录 | <https://linjunwu985-alt.github.io/ai-game-remakes-visual/> |
+| 游戏交互技能图鉴 | <https://linjunwu985-alt.github.io/game-interaction-atlas/> |
+| 休闲博彩拆解 | <https://linjunwu985-alt.github.io/social-casino-teardown/> |
+| 机制周期表 | <https://linjunwu985-alt.github.io/indie-mechanic-table/> |
+| LUDOS · 玩法机制视觉图谱 | <https://linjunwu985-alt.github.io/ludos/lexicon/> |
+
 ## 设计原则：一个界面只说一件事
 
-- **首页**：没有独立封面页，打开直接进入「HMI设计」合集；顶部胶囊切换 2 个合集，只有一个合集时自动隐藏切换条。
+- **首页**：没有独立封面页，打开直接进入「HMI设计」合集；顶部胶囊切换 3 个合集，只有一个合集时自动隐藏切换条。
 - **合集**：一次只展示一个合集。大标题 + 一句说明 + 大图网格，没有侧栏、统计条和多层信息。
 - **卡片**：只保留首页截图和网站名称；悬停出现「实时预览」，标题右侧的 `↗` 直达原站。
 - **搜索**：独立一页，只做搜索这一件事；`/` 或 `⌘K` 打开，`Esc` 清空 / 退出。
@@ -50,7 +60,7 @@
 
 ```text
 index.html      页面、样式与交互（单文件，无外部依赖）
-shots/          7 个站点的真实首页截图
+shots/          12 个站点的真实首页截图
 entry/          个人主页入口横幅与按钮（由个人主页 README 引用）
 preview.jpg     README 合集页预览图
 online.svg      README 顶部在线访问按钮
@@ -60,7 +70,7 @@ online.svg      README 顶部在线访问按钮
 ## 新增或更新站点
 
 1. 将 `960×600` 的首页截图放到 `shots/<slug>.jpg`。
-2. 在 `index.html` 的 `SITES` 中新增一条记录：`slug / title / en / cat / desc`。
+2. 在 `index.html` 的 `SITES` 中新增一条记录：`slug / title / en / cat / desc`；如入口不是站点根路径，可加 `path`（例如 `ludos/lexicon/`）。
 3. 如属于新合集，在 `CATS` 中补充分类的 `id / label / color / desc`；多于一个合集时顶部切换条会自动出现。
 
 部署方式保持不变：更新 `main` 分支后由 GitHub Pages 自动发布。

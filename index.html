@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>网站图鉴 · Website Atlas</title>
-<meta name="description" content="7 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta name="description" content="12 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="网站图鉴 · Website Atlas">
-<meta property="og:description" content="7 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
+<meta property="og:description" content="12 个真实网站首页截图图鉴：一个界面只看一个合集，点一下就能实时预览。">
 <meta property="og:type" content="website">
 <link rel="preload" as="image" href="shots/china-ev-sites-study.jpg">
 <style>
@@ -266,7 +266,7 @@ h1,h2,h3,p{margin:0}
     <div class="search-bar">
       <div class="search-field" id="searchField">
         <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
-        <input id="q" type="search" placeholder="搜索 7 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
+        <input id="q" type="search" placeholder="搜索 12 个网站…" autocomplete="off" spellcheck="false" aria-label="搜索网站">
         <button class="search-clear" id="qClear" type="button" aria-label="清空搜索" hidden><svg class="ico"><use href="#i-x"/></svg></button>
       </div>
       <button class="search-cancel" id="searchCancel" type="button">取消</button>
@@ -278,7 +278,7 @@ h1,h2,h3,p{margin:0}
 <footer class="foot">
   <div class="wrap foot-in">
     <span>网站图鉴 · Website Atlas</span>
-    <span id="footCount">7 个网站 · 2 个合集</span>
+    <span id="footCount">12 个网站 · 3 个合集</span>
   </div>
 </footer>
 
@@ -306,7 +306,7 @@ h1,h2,h3,p{margin:0}
 
 <script>
 /* ============================================================
-   数据：7 个网站 · 2 个合集
+   数据：12 个网站 · 3 个合集
    ============================================================ */
 const SITES = [
   {slug:'china-ev-sites-study', title:'汽车官网图鉴', en:'China EV Sites Study', cat:'hmi', desc:'19 个汽车品牌官网的设计研究档案，含 14 个非官方前端复刻、16 组设计规范与全球参考。'},
@@ -316,12 +316,19 @@ const SITES = [
   {slug:'form-design-index', title:'形序 · 全球设计系统索引', en:'Form Design Index', cat:'spec', desc:'569 条设计资料，覆盖中国、海外与精选设计系统，可检索 18,802 个 GitHub 项目。'},
   {slug:'age-friendly-atlas', title:'适老化产品手册', en:'Age-Friendly Atlas', cat:'spec', desc:'先调到 72 岁，再看你做的页面：模拟器、对比度工具、标准对照与十个常见坑。'},
   {slug:'lottie-rive-motion-pack', title:'Motion Pack 12 · 微动效素材包', en:'Lottie / Rive Motion Pack', cat:'spec', desc:'12 个可交互 Lottie 微动效素材，附实时预览台、接入代码与三道质检记录。'},
-  {slug:'appleslides-replica', title:'Apple Slides 演示图库', en:'Apple Slides Study Replica', cat:'spec', desc:'Apple 发布会幻灯片页面的静态学习复刻，便当格布局与时间/分类筛选。'}
+  {slug:'appleslides-replica', title:'Apple Slides 演示图库', en:'Apple Slides Study Replica', cat:'spec', desc:'Apple 发布会幻灯片页面的静态学习复刻，便当格布局与时间/分类筛选。'},
+
+  {slug:'ai-game-remakes-visual', title:'AI 游戏复刻目录', en:'AI Game Remakes Visual', cat:'game', desc:'带缩略图、玩法说明与直达链接的 AI 制作 / 复刻游戏可视化目录，数据可回溯源码。'},
+  {slug:'game-interaction-atlas', title:'游戏交互技能图鉴', en:'Game Interaction Atlas', cat:'game', desc:'七门游戏设计手艺，一页一个重点：14 张原创矢量图解、21 份精选参考与可带走的验收清单。'},
+  {slug:'social-casino-teardown', title:'休闲博彩拆解', en:'Social Casino Teardown', cat:'game', desc:'10 款游戏 × 9 个模型 × 42 个维度的痛点与策略拆解，430 个判断标注证据等级。'},
+  {slug:'indie-mechanic-table', title:'机制周期表', en:'Indie Mechanic Table', cat:'game', desc:'36 个独立游戏通用机制、20 条配对规则与设计简报导出。'},
+  {slug:'ludos', title:'LUDOS · 玩法机制视觉图谱', en:'LUDOS', cat:'game', path:'ludos/lexicon/', desc:'64 个核心玩法机制、64 张来自真实游戏的高清主视觉，一屏只讲一个机制，按六个层级浏览与搜索。'}
 ];
 
 const CATS = [
   {id:'hmi',  label:'HMI设计',           color:'#00c7be', desc:'汽车官网与智能座舱的 HMI 视觉、模式与交互研究'},
-  {id:'spec', label:'设计规范和组件设计', color:'#0a84ff', desc:'设计规范、设计系统、组件与可复用的视觉方法'}
+  {id:'spec', label:'设计规范和组件设计', color:'#0a84ff', desc:'设计规范、设计系统、组件与可复用的视觉方法'},
+  {id:'game', label:'游戏相关设计',       color:'#ff9f0a', desc:'玩法机制、游戏交互、AI 复刻与游戏设计研究'}
 ];
 
 const CAT_MAP = Object.fromEntries(CATS.map(c => [c.id, c]));
@@ -333,6 +340,7 @@ const HOME_CAT = CATS[0].id;
 const IS_LOCAL = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
 const LOCAL_PATHS = {};
 function siteHref(s){
+  if (s.path) return 'https://linjunwu985-alt.github.io/' + s.path;
   if (IS_LOCAL) return LOCAL_PATHS[s.slug] || ('/' + s.slug + '/');
   return 'https://linjunwu985-alt.github.io/' + s.slug + '/';
 }

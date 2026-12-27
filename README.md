@@ -6,10 +6,10 @@
 
 # 网站图鉴 · Website Atlas
 
-一面「一个界面只说一件事」的网站图鉴：31 个真实网站首页截图，点一下就能预览。
+一面「一个界面只说一件事」的网站图鉴：32 个真实网站首页截图，点一下就能预览。
 
 - 在线网站：<https://linjunwu985-alt.github.io/website-gallery/>
-- 覆盖合集：HMI相关设计（4）· 设计规范和组件设计（6）· 游戏相关设计（5）· AI模型相关（2）· 赚钱和用户痛点发掘（13）· 生存相关知识（1）
+- 覆盖合集：HMI相关设计（5）· 设计规范和组件设计（6）· 游戏相关设计（5）· AI模型相关（2）· 赚钱和用户痛点发掘（13）· 生存相关知识（1）
 
 <p align="center">
   <a href="https://linjunwu985-alt.github.io/website-gallery/?cat=spec">
@@ -19,7 +19,7 @@
 
 ## 当前收录
 
-### HMI相关设计（4）
+### HMI相关设计（5）
 
 | 网站 | 地址 |
 | --- | --- |
@@ -27,6 +27,7 @@
 | 座舱图鉴 · HMI Visual Atlas | <https://linjunwu985-alt.github.io/hmi-visual-atlas/> |
 | HMI 技能图鉴 | <https://linjunwu985-alt.github.io/hmi-skill-gallery/> |
 | 座舱技能图鉴 · 十项技能，一屏一张 | <https://linjunwu985-alt.github.io/hmi-skill-atlas/> |
+| 座舱瞬间 · HMI MOMENTS | <https://linjunwu985-alt.github.io/hmi-moments/> |
 
 ### 设计规范和组件设计（6）
 
@@ -94,7 +95,7 @@
 
 ```text
 index.html      页面、样式与交互（单文件，无外部依赖）
-shots/          31 个站点的真实首页截图
+shots/          32 个站点的真实首页截图
 entry/          个人主页入口按钮（由个人主页 README 引用）
 preview.jpg     README 合集页预览图
 online.svg      README 顶部在线访问按钮

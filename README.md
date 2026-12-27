@@ -80,7 +80,7 @@
 ```text
 index.html      页面、样式与交互（单文件，无外部依赖）
 shots/          26 个站点的真实首页截图
-entry/          个人主页入口横幅与按钮（由个人主页 README 引用）
+entry/          个人主页入口按钮（由个人主页 README 引用）
 preview.jpg     README 合集页预览图
 online.svg      README 顶部在线访问按钮
 .nojekyll       GitHub Pages 配置
